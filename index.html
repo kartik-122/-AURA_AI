@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA_AI!!</title>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/showdown/2.1.0/showdown.min.js"></script>
+  <script type="module" crossorigin src="/assets/index-6a0a7858.js"></script>
+  <link rel="stylesheet" href="/assets/index-e9deb294.css">
+</head>
+<body>
+    <div id="app-container">
+        <div id="chat-container">
+            <h1>AURA_AI!!</h1>
+            <p class="desktop-note">note: use desktop for better experience!!</p>
+            <div id="welcome-container">
+                <h2>Welcome to AURA_AI!!</h2>
+                <p>Your AI-powered chat assistant. Ask me anything!</p>
+                <div class="sample-prompts">
+                    <button class="sample-prompt">"Explain quantum computing in simple terms"</button>
+                    <button class="sample-prompt">"Write a python script to merge two CSV files"</button>
+                    <button class="sample-prompt">"What are some tips for a healthy diet?"</button>
+                </div>
+            </div>
+            <div id="chat-history"></div>
+            <div id="typing-indicator" class="hidden">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div id="input-container">
+                <input type="text" id="message-input" placeholder="Type your message...">
+                <button id="send-button">Send</button>
+            </div>
+            <button id="save-chat-button">Save Chat</button>
+            <button id="see-history-button">See History</button>
+            <button id="clear-chat-button">Clear Chat</button>
+            <button id="export-chat-button">Export Chat</button>
+        </div>
+    </div>
+    <div id="history-modal" class="hidden">
+        <div id="history-modal-content">
+            <span id="close-history-modal">&times;</span>
+            <h2>All Chat History</h2>
+            <div id="full-history-container"></div>
+        </div>
+    </div>
+    <footer>
+        <p>Powered by Gemini</p>
+        <p>Made by Kartik</p>
+    </footer>
+    
+</body>
+</html>
