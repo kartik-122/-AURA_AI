@@ -1,42 +1,53 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Baking with the Gemini API</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA_AI!!</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/showdown/2.1.0/showdown.min.js"></script>
 </head>
-
 <body>
-  <main>
-    <h1>Baking with the Gemini API</h1>
-    <form>
-      <div class="image-picker">
-        <label class="image-choice">
-          <input type="radio" checked name="chosen-image" value="/baked_goods_1.jpg">
-          <img src="/baked_goods_1.jpg">
-        </label>
-        <label class="image-choice">
-          <input type="radio" name="chosen-image" value="/baked_goods_2.jpg">
-          <img src="/baked_goods_2.jpg">
-        </label>
-        <label class="image-choice">
-          <input type="radio" name="chosen-image" value="/baked_goods_3.jpg">
-          <img src="/baked_goods_3.jpg">
-        </label>
-      </div>
-      <div class="prompt-box">
-        <label>
-          <input name="prompt" placeholder="Enter instructions here" type="text"
-            value="Provide an example recipe for the baked goods in the image">
-        </label>
-        <button type="submit">Go</button>
-      </div>
-    </form>
-    <p class="output">(Results will appear here)</p>
-  </main>
-
-  <script type="module" src="/main.js"></script>
+    <div id="app-container">
+        <div id="chat-container">
+            <h1>AURA_AI!!</h1>
+            <p class="desktop-note">note: use desktop for better experience!!</p>
+            <div id="welcome-container">
+                <h2>Welcome to AURA_AI!!</h2>
+                <p>Your AI-powered chat assistant. Ask me anything!</p>
+                <div class="sample-prompts">
+                    <button class="sample-prompt">"Explain quantum computing in simple terms"</button>
+                    <button class="sample-prompt">"Write a python script to merge two CSV files"</button>
+                    <button class="sample-prompt">"What are some tips for a healthy diet?"</button>
+                </div>
+            </div>
+            <div id="chat-history"></div>
+            <div id="typing-indicator" class="hidden">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div id="input-container">
+                <input type="text" id="message-input" placeholder="Type your message...">
+                <button id="send-button">Send</button>
+            </div>
+            <button id="save-chat-button">Save Chat</button>
+            <button id="see-history-button">See History</button>
+            <button id="clear-chat-button">Clear Chat</button>
+            <button id="export-chat-button">Export Chat</button>
+        </div>
+    </div>
+    <div id="history-modal" class="hidden">
+        <div id="history-modal-content">
+            <span id="close-history-modal">&times;</span>
+            <h2>All Chat History</h2>
+            <div id="full-history-container"></div>
+        </div>
+    </div>
+    <footer>
+        <p>Powered by Gemini</p>
+        <p>Made by Kartik</p>
+    </footer>
+    <script type="module" src="main.js"></script>
 </body>
-
 </html>

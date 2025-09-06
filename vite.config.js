@@ -6,5 +6,13 @@ export default defineConfig(({command, mode}) => {
     define: {
       'process.env.GOOGLE_API_KEY': JSON.stringify(env.GOOGLE_API_KEY),
     },
+    server: {
+      host: '0.0.0.0',
+      port: 8080,
+    },
+    preview: {
+      host: '0.0.0.0',
+      port: 8080,
+    }
   }
 })
